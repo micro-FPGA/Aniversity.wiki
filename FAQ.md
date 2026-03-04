@@ -10,5 +10,5 @@ Read the questions and answer them! When you get the right answer, you will know
 # Impossible questions?
 The questions are not impossible. You just need to use your brain and think. When you see the solution path, you understand it.
 
-# I have a question
+# I have a question!
 You have a good question that you think would be good one for Aniversity? Let us know, we can add your question to the Aniversity course.
