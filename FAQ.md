@@ -1,3 +1,6 @@
+# What is Aniversity?
+Aniversity name is coming from the word University. I applied bit flip two times and the University did come Aniversity. Aniversity is a little bit like University, you can enroll and graudate. Anyone can enroll, there is no fee.
+
 # How to Enroll
 There is no procedure for this. If you are reading this FAQ, consider yourself accepted as a student at Aniversity.
 
